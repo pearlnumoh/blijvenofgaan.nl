@@ -1,6 +1,6 @@
 # Blijvenofgaan.nl
 
-Statische website voor blijvenofgaan.nl (Belpearl, Pearl), gehost via GitHub Pages.
+Statische website voor hoevertelikhetdekinderen.nl (Belpearl, Pearl), gehost via GitHub Pages. De repo heet nog `blijvenofgaan.nl` omdat hier eerst de site Blijven of gaan stond.
 
 Sinds december 2026 staat hier alleen nog de pagina "Hoe vertel ik het de kinderen?" (`index.html`). Pearl is gestopt met "Blijven of gaan": die oude site (10-daagse, werkboek, Twijfelbingo, Scheidingscheck) staat bewaard in de branch `archief-blijven-of-gaan`.
 
@@ -21,4 +21,6 @@ Sinds december 2026 staat hier alleen nog de pagina "Hoe vertel ik het de kinder
 
 ## Domein
 
-- `CNAME` bevat `blijvenofgaan.nl` (zonder www). DNS staat bij mijn.host; www.blijvenofgaan.nl wordt door GitHub Pages doorgestuurd naar blijvenofgaan.nl.
+- `CNAME` bevat `hoevertelikhetdekinderen.nl` (zonder www). DNS staat bij mijn.host: vier A- en vier AAAA-records van GitHub Pages op het domein zelf, en `www` als CNAME naar `pearlnumoh.github.io`. GitHub Pages stuurt www door naar het adres zonder www.
+- De records voor e-mail (MX, SPF, DKIM, DMARC, `mail`) en de `*`-records bij mijn.host niet aanpassen.
+- blijvenofgaan.nl (ook bij mijn.host) wordt doorgestuurd naar https://hoevertelikhetdekinderen.nl.
