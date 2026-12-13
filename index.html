@@ -4,94 +4,297 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="no-referrer">
-<title>Blijven of Gaan</title>
-<meta name="description" content="Twijfel je over je relatie? Pearl helpt je helder te krijgen wat jij wilt, zonder je een kant op te duwen. De Scheidingscheck en de 10-daagse.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%233E5233'/%3E%3C/svg%3E">
-<link rel="preload" href="assets/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css">
+<title>Hoe vertel ik het de kinderen? | Voorbereiding als jullie uit elkaar gaan</title>
+<meta name="description" content="Jullie gaan uit elkaar. Hoe vertel je het de kinderen? Pearl helpt je dit gesprek voor te bereiden, ook 's avonds en in het weekend. De relatie stopt, maar het gezin blijft.">
+<link rel="canonical" href="https://blijvenofgaan.nl/">
+<meta property="og:title" content="Hoe vertel ik het de kinderen?">
+<meta property="og:description" content="Jullie gaan uit elkaar. Hoe vertel je het de kinderen? Pearl helpt je dit gesprek voor te bereiden, ook 's avonds en in het weekend. De relatie stopt, maar het gezin blijft.">
+<meta property="og:url" content="https://blijvenofgaan.nl/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23D6177A'/%3E%3Ccircle cx='12' cy='12' r='3' fill='%2314B8B0'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Fraunces en Inter staan op de eigen site: geen verzoeken naar Google */
+@font-face{font-family:Fraunces;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/fraunces-latin-opsz-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin-600-normal.woff2) format("woff2")}
+
+:root{
+  --ink:#2B2318; --cream:#FBF6EC; --sand:#F3E7D3; --line:#E9DAC2; --muted:#5B5140;
+  --pink:#D6177A; --pink-dark:#B0105F; --pink-darker:#7E0B44; --teal:#14B8B0; --teal-dark:#0B7F79;
+  --serif:Fraunces, Georgia, serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter, system-ui, sans-serif;font-size:18px;line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:var(--pink-dark)} a:hover{color:var(--pink-darker)}
+p,h1,h2,h3{margin:0}
+h1,h2{font-family:var(--serif);font-weight:600}
+h2{font-size:40px;line-height:1.15}
+h3{font-size:20px;font-weight:600}
+img{max-width:100%;display:block}
+[id]{scroll-margin-top:16px}
+
+.section{padding:72px 24px;display:flex;justify-content:center}
+.wide{max-width:1040px;width:100%;display:flex;flex-direction:column;gap:36px}
+.narrow{max-width:760px;width:100%;display:flex;flex-direction:column}
+.white{background:#FFFFFF}
+
+.btn{display:inline-block;background:var(--pink);color:#FFFFFF;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:10px}
+.btn:hover{background:var(--pink-dark);color:#FFFFFF}
+.btn.outline{background:transparent;border:2px solid var(--ink);color:var(--ink);padding:12px 24px}
+.btn.outline:hover{background:var(--ink);color:#FFFFFF}
+.btn:focus-visible{outline:3px solid var(--teal-dark);outline-offset:3px}
+
+/* Kop */
+.hero{padding:72px 24px 64px;display:flex;justify-content:center}
+.hero-in{max-width:1040px;width:100%;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero-text{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
+h1{font-size:64px;line-height:1.05}
+h1 span{color:var(--pink)}
+.lede{font-size:21px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.hero-art{flex:1 1 280px;display:flex;justify-content:center}
+.art{position:relative;width:300px;height:300px}
+.art .big{position:absolute;inset:0;border-radius:50%;background:var(--pink)}
+.art .small{position:absolute;right:-10px;bottom:10px;width:120px;height:120px;border-radius:50%;background:var(--teal)}
+.art .card{position:absolute;left:60px;top:60px;width:180px;height:180px;border-radius:50%;background:var(--sand);border:6px solid var(--ink);display:flex;flex-direction:column;justify-content:center;gap:14px;padding:0 36px}
+.art .card i{display:block;height:8px;border-radius:4px;background:var(--ink)}
+
+/* Inleiding */
+.intro{padding-top:0}
+.intro .narrow{gap:18px;font-size:20px}
+.intro .accent{font-weight:500;color:var(--pink-dark)}
+.intro .strong{font-weight:500}
+
+/* Stappen */
+.grid{display:grid;gap:20px}
+.steps{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.step{background:var(--cream);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.step .num{font-family:var(--serif);font-size:36px;line-height:1;color:var(--pink)}
+.step .num.teal{color:var(--teal-dark)}
+.step p:not(.num){font-size:16px}
+
+/* Keuzes */
+.offers{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:stretch}
+.offer{background:#FFFFFF;border:2px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.offer.featured{border:3px solid var(--pink)}
+.offer h3{font-family:var(--serif);font-size:26px}
+.offer .desc{font-size:16px;flex-grow:1}
+.price{font-size:36px;font-weight:600}
+.later{font-size:14px;color:var(--muted)}
+.offer .btn{display:block;text-align:center;padding:14px 20px}
+.note{font-size:16px;color:var(--muted)}
+
+/* Avond en weekend */
+.teal-band{background:var(--teal)}
+.teal-band .narrow{gap:16px;color:#0B2E2C}
+.teal-band h2{font-size:36px}
+.teal-band p{font-size:19px}
+.teal-band .strong{font-weight:500}
+
+/* Over mij */
+.about{max-width:1040px;width:100%;display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.portrait{flex:1 1 260px;max-width:320px;aspect-ratio:1/1;border-radius:50%;overflow:hidden;background:var(--sand)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.about-text{flex:999 1 420px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.about-text h2{font-size:36px}
+.about-text .tagline{font-weight:600;color:var(--pink)}
+
+/* Vragen */
+.faq .narrow{gap:28px}
+.faq h2{font-size:36px}
+.qa{display:flex;flex-direction:column;gap:6px}
+.qa p{font-size:17px}
+
+/* Afsluiting */
+.closing{padding:88px 24px;background:var(--pink)}
+.closing .narrow{gap:24px;align-items:flex-start;color:#FFFFFF}
+.closing .quote{font-family:var(--serif);font-size:34px;line-height:1.25}
+.closing .big{font-size:22px;font-weight:600}
+.closing .sub{font-size:20px}
+.closing .btn{background:#FFFFFF;color:#A3125D}
+.closing .btn:hover{background:var(--cream);color:var(--pink-darker)}
+
+footer{padding:32px 24px;display:flex;justify-content:center}
+footer p{max-width:1040px;width:100%;font-size:14px;color:var(--muted)}
+
+@media (max-width:640px){
+  .hero{padding:48px 20px}
+  .section,.closing{padding-left:20px;padding-right:20px}
+  .section{padding-top:56px;padding-bottom:56px}
+  .intro{padding-top:0}
+  h1{font-size:44px}
+  h2{font-size:32px}
+  .teal-band h2,.about-text h2,.faq h2{font-size:30px}
+  .closing{padding-top:64px;padding-bottom:64px}
+  .closing .quote{font-size:27px}
+  .lede{font-size:19px}
+  .intro .narrow{font-size:18px}
+  .art{width:240px;height:240px}
+  .art .card{left:45px;top:45px;width:150px;height:150px;padding:0 28px;gap:11px}
+  .art .small{width:96px;height:96px}
+  .steps,.offers{grid-template-columns:1fr}
+  .portrait{max-width:240px}
+}
+</style>
 </head>
 <body>
 
-<header>
-  <div class="nav">
-    <a class="logo" href="./" aria-label="Blijven of Gaan, naar de hoofdpagina"><span class="dot"></span>Blijven of Gaan</a>
-    <nav class="links" aria-label="Hoofdmenu">
-      <a href="werkboek/">Gratis werkboek</a>
-      <a href="10-daagse/">De 10-daagse</a>
-      <a href="#scheidingscheck">De Scheidingscheck</a>
-      <a class="btn" href="mailto:hello@pearlfamilycounseling.com">Contact</a>
-    </nav>
+<header class="hero">
+  <div class="hero-in">
+    <div class="hero-text">
+      <p class="eyebrow">Voor ouders die uit elkaar gaan</p>
+      <h1>Hoe vertel ik het <span>de kinderen?</span></h1>
+      <p class="lede">De beslissing is genomen: jullie gaan uit elkaar. Nu moeten de kinderen het horen. Maar hoe?</p>
+      <div class="actions">
+        <a class="btn" href="#kies">Plan je gesprek</a>
+        <a class="btn outline" href="#stappen">Hoe het werkt</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="art">
+        <div class="big"></div>
+        <div class="small"></div>
+        <div class="card"><i style="width:100%"></i><i style="width:75%"></i><i style="width:55%"></i></div>
+      </div>
+    </div>
   </div>
 </header>
 
-<main id="top">
+<main>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Voor wie twijfelt over de relatie</p>
-      <h1>Blijven <em>of gaan?</em></h1>
-      <p class="small" style="margin-top:20px;">Download hier de gratis <a href="twijfelbingo.pdf" download>Twijfelbingo</a>.</p>
-      <a class="wb-feature" style="margin-top:36px;" href="werkboek/">
-        <img src="werkboek/voorkant.jpg" alt="Voorkant van het gratis werkboek Alles op een rij" width="637" height="900">
-        <div>
-          <p class="eyebrow">Gratis werkboek</p>
-          <h2>Alles op een rij</h2>
-          <p>Ga je uit elkaar? Voor overzicht, structuur en duidelijkheid tijdens je scheiding. Breng stap voor stap in kaart waar je nu staat en wat je voor de komende tijd afspreekt. Je vult het digitaal in.</p>
-          <span class="btn">Download het gratis werkboek</span>
-        </div>
-      </a>
+  <section class="section intro">
+    <div class="narrow">
+      <p>Je vertelt het maar één keer voor het eerst. Precies genoeg voor dat moment: wat er speelt en wat voor hen belangrijk is. De vragen komen daarna.</p>
+      <p class="accent">De relatie stopt, maar het gezin blijft. Als je er middenin zit, voelt dat vaak onmogelijk, en precies daar gaat het mis. Ik laat je zien hoe het wel kan, en hoe je dat je kinderen laat voelen.</p>
+      <p>Want voor je kinderen begint het pas bij dat gesprek. Daarom maken we ook een plan voor daarna: hoe het verder gaat, en hoe je het helder voor ze houdt.</p>
+      <p class="strong">Ik help je met wat je beter niet zegt, en met de woorden die wél passen. Zo neem je je kinderen mee, zonder ze te belasten.</p>
     </div>
   </section>
 
-  <hr class="divider">
-
-  <!-- AANBOD -->
-  <section class="alt">
-    <div class="wrap">
-      <div class="offers">
-        <div class="offer new">
-          <p class="eyebrow">Nieuw · pilot 30 november t/m 9 december</p>
-          <h2>De 10-daagse</h2>
-          <p>Twijfel je over je relatie? Tien dagen lang krijg je elke dag één vraag die je helpt helder te krijgen wat jij wilt: blijven of gaan.</p>
-          <p class="small">Pilot van 30 november t/m 9 december · €97</p>
-          <span class="spacer"></span>
-          <a class="btn" href="10-daagse/">Bekijk de 10-daagse</a>
+  <section class="section white" id="stappen">
+    <div class="wide">
+      <h2>In 6 stappen goed voorbereid</h2>
+      <div class="grid steps">
+        <div class="step">
+          <p class="num">1</p>
+          <h3>Vragenlijst</h3>
+          <p>Vooraf vul je een korte vragenlijst in. Zo weet ik meer over je gezin en kan ik me alvast voorbereiden.</p>
         </div>
-        <div class="offer main" id="scheidingscheck">
-          <p class="eyebrow">Blijven of Gaan</p>
-          <h2>De Scheidingscheck</h2>
-          <p>Voor wie echt tot de kern wil komen. Je begint met een uitgebreide vragenlijst van bijna 100 vragen over wat er in jouw afweging meespeelt. Daarna volgt een gesprek van 55 minuten waarin we samen door je antwoorden gaan.</p>
-          <span class="spacer"></span>
-          <a class="btn ghost" href="mailto:hello@pearlfamilycounseling.com?subject=Vraag%20over%20de%20Scheidingscheck">Neem contact op</a>
+        <div class="step">
+          <p class="num">2</p>
+          <h3>Het gesprek</h3>
+          <p>We kijken naar wat je wilt vertellen, wat een goed moment is, en hoe je omgaat met de vragen van je kinderen. Ook kijken we hoe je het zichtbaar maakt, passend bij hun leeftijd. Bijvoorbeeld met een eigen boekje, of door het uit te beelden met speelgoed en knuffels.</p>
+        </div>
+        <div class="step">
+          <p class="num">3</p>
+          <h3>Drie bierviltjes</h3>
+          <p>Geen lang verhaal, want dan vertel je al snel te veel. Wat je wilt vertellen, en wat je kinderen op dit moment kunnen horen en onthouden, past op drie bierviltjes.</p>
+        </div>
+        <div class="step">
+          <p class="num teal">4</p>
+          <h3>Hoe nu verder</h3>
+          <p>Na het vertellen begint het pas voor je kinderen. Je krijgt het spelbord "hoe nu verder": een A4 om zelf in te vullen. Zo zien je kinderen waar jullie nu staan, wat er onderweg gebeurt en waar jullie naartoe gaan.</p>
+        </div>
+        <div class="step">
+          <p class="num teal">5</p>
+          <h3>Een week back-up</h3>
+          <p>Vanaf het moment dat ons gesprek is afgerond, ben ik zeven dagen je back-up via Telegram of Signal. Voor de vragen die nog opkomen, en voor de vragen die je niet had verwacht maar die wel kwamen. Maak je een eigen boekje? Stuur het gerust, dan kijk ik mee. Je krijgt altijd binnen 24 uur antwoord, ook in het weekend.</p>
+        </div>
+        <div class="step">
+          <p class="num teal">6</p>
+          <h3>Check-in</h3>
+          <p>Binnen twee weken na het vertellen hebben we een check-in van 20 minuten: hoe ging het, en wat is er nog nodig?</p>
         </div>
       </div>
-      <p class="small" style="margin-top:28px;">Liever één losse vraag stellen? Plan een kort belconsult via <a href="https://belpearl.nl">belpearl.nl</a>.</p>
     </div>
   </section>
 
-  <!-- OVER MIJ -->
-  <section id="over-mij">
-    <div class="wrap about">
-      <img class="about-photo" src="assets/img/pearl.jpg" alt="Pearl" width="280" height="280" loading="lazy">
+  <section class="section" id="kies">
+    <div class="wide">
+      <h2>Kies wat bij jullie past</h2>
+      <div class="grid offers">
+        <div class="offer">
+          <h3>Alleen voorbereiden</h3>
+          <p class="desc">Jij bereidt het gesprek met mij voor, in een gesprek van 50 minuten.</p>
+          <p><span class="price">€345</span><br><span class="later">vanaf 31 december €395</span></p>
+          <a class="btn" href="https://blijvenofgaan.plugandpay.com/checkout/hoe-vertel-ik-het-de-kinderen-alleen-voorbereiden">Plan je gesprek</a>
+        </div>
+        <div class="offer featured">
+          <h3>Samen voorbereiden</h3>
+          <p class="desc">Jullie bereiden het als ouders samen met mij voor, in een gesprek van 75 minuten. Ook als jullie besluiten dat één van jullie het vertelt.</p>
+          <p><span class="price">€445</span><br><span class="later">vanaf 31 december €495</span></p>
+          <a class="btn" href="https://blijvenofgaan.plugandpay.com/checkout/hoe-vertel-ik-het-de-kinderen-samen-voorbereiden">Plan jullie gesprek</a>
+        </div>
+        <div class="offer">
+          <h3>Samen vertellen, met mij erbij</h3>
+          <p class="desc">Een voorbereidend gesprek van 75 minuten, en ik ben maximaal een uur aanwezig als jullie het vertellen.</p>
+          <p><span class="price">€695</span></p>
+          <a class="btn" href="https://blijvenofgaan.plugandpay.com/checkout/hoe-vertel-ik-het-de-kinderen-samen-vertellen-met-mij-erbij">Plan jullie gesprek</a>
+        </div>
+      </div>
+      <p class="note">Extra mogelijk: een extra check-in van 20 minuten (€45), een gesprek op dezelfde dag of avond (€20 toeslag), of de ouderschapsplan prep challenge (€77).</p>
+    </div>
+  </section>
+
+  <section class="section teal-band">
+    <div class="narrow">
+      <h2>Ook 's avonds en in het weekend</h2>
+      <p>Je wilt dit zorgvuldig doen. Tegelijk is je agenda al vol, met werk, de kinderen en alles wat er nu speelt. Daarom kun je bij mij ook 's avonds en in het weekend terecht. We kunnen elkaar spreken via een videogesprek, telefonisch of op locatie in Utrecht.</p>
+      <p class="strong">Na je boeking neem ik zo snel mogelijk, maar uiterlijk binnen 24 uur, contact met je op om een tijd af te spreken.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="about">
+      <div class="portrait">
+        <img src="/assets/img/pearl.jpg" width="560" height="560" alt="Pearl, lachend tegen een lichte muur" decoding="async">
+      </div>
       <div class="about-text">
-        <p class="eyebrow">Over mij</p>
-        <h2>Pearl</h2>
-        <p>Ik ben Pearl: moeder, mens en professional. Al twintig jaar werk ik met gezinnen rondom scheiding. Bij elke scheiding valt het me weer op hoeveel er door een partner getwijfeld is. En hoeveel het scheelt als je overzicht hebt en voorbereid bent. Er komt zoveel op je af. Je weet niet waar je moet beginnen, en je wilt niets vergeten.</p>
-        <p>Wil je met me samenwerken? Ik geef kortdurende, praktische scheidingscoaching. En ik maak graag ouderschapsplannen, in kleine groepjes of één op één.</p>
-        <p>Warme groet,<br>Pearl</p>
+        <h2>Over mij</h2>
+        <p>Ik ben Pearl. Ik weet dat we als ouders, met de beste bedoelingen, soms de verkeerde dingen zeggen of doen. Zeker als je onder druk staat en veel stress ervaart. Ik help je graag om helder te krijgen wat je wilt zeggen, en vooral ook wat je níet wilt zeggen.</p>
+        <p>Als familietherapeut, mediator en haptonoom, en vooral als mens, werk ik al twintig jaar met gezinnen rondom scheiding.</p>
+        <p class="tagline">Warm, betrokken en professioneel.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="section white faq">
+    <div class="narrow">
+      <h2>Veelgestelde vragen</h2>
+      <div class="qa">
+        <h3>Wanneer kan ik het beste boeken?</h3>
+        <p>Zodra het besluit genomen is. Kinderen voelen vaak al dat er iets speelt, ook als niemand iets zegt. Hoe korter de tijd tussen het besluit en het vertellen, hoe beter. We plannen het gesprek daarom zo dat je het binnen een paar dagen daarna kunt vertellen.</p>
+      </div>
+      <div class="qa">
+        <h3>Wat als we het als ouders niet eens zijn?</h3>
+        <p>Dan kijk ik samen met jou of jullie naar wat al wél verteld kan worden. Zo hoeven je kinderen niet te wachten tot alles rond is. Merk je dat er meer speelt dan alleen dit gesprek, en wil je langer begeleid worden? Vraag me gerust naar de mogelijkheden, voor of na ons gesprek.</p>
+      </div>
+      <div class="qa">
+        <h3>Moeten we het dan ook samen vertellen?</h3>
+        <p>Nee. Soms blijkt tijdens de voorbereiding dat het beter is als één van jullie het vertelt. Het belangrijkste is dat jullie hetzelfde verhaal vertellen.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section closing">
+    <div class="narrow">
+      <p class="quote">Elk kind loopt krassen op door een scheiding. Hoe je het aanpakt, bepaalt hoe diep die krassen worden.</p>
+      <p class="big">Jullie gaan uit elkaar. De relatie stopt, maar het gezin blijft.</p>
+      <p class="sub">Bereid jezelf en de kinderen goed voor, en beperk de schade.</p>
+      <a class="btn" href="#kies">Plan je gesprek</a>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <div class="wrap">
-    <span>© Blijven of Gaan · Pearl</span>
-    <span><a href="mailto:hello@pearlfamilycounseling.com">hello@pearlfamilycounseling.com</a> · <a href="https://belpearl.nl">belpearl.nl</a></span>
-  </div>
+  <p>Pearl · familietherapeut, mediator en haptonoom · Utrecht</p>
 </footer>
 
 </body>
