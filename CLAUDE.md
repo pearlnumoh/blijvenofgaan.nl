@@ -7,6 +7,7 @@ Sinds december 2026 staat hier alleen nog de pagina "Hoe vertel ik het de kinder
 ## Structuur
 
 - `index.html`: de hele pagina, HTML en CSS
+- `scheiden-met-kinderen/index.html`: pagina "Scheiden met kinderen: waar begin je?", met link onderaan de homepage
 - `assets/fonts/`: Fraunces (koppen) en Inter (tekst), zelf gehost
 - `assets/img/pearl.jpg`: foto bij "Over mij"
 - `404.html`, `10-daagse/`, `werkboek/`: sturen oude adressen door naar de homepage
