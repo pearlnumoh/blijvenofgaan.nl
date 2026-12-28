@@ -8,6 +8,7 @@ Sinds december 2026 staat hier alleen nog de pagina "Hoe vertel ik het de kinder
 
 - `index.html`: de hele pagina, HTML en CSS
 - `scheiden-met-kinderen/index.html`: pagina "Scheiden met kinderen: waar begin je?", met link onderaan de homepage
+- `ouderschapsplan-opstellen/index.html`: pagina "Ouderschapsplan opstellen", met link onderaan de homepage. De knop "Plan je gesprek" is tijdelijk: die gaat naar de prep challenge zodra die te koop is
 - `assets/fonts/`: Fraunces (koppen) en Inter (tekst), zelf gehost
 - `assets/img/pearl.jpg`: foto bij "Over mij"
 - `404.html`, `10-daagse/`, `werkboek/`: sturen oude adressen door naar de homepage
