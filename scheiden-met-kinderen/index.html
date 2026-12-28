@@ -143,9 +143,19 @@ footer p{max-width:1040px;width:100%;font-size:14px;color:var(--muted)}
   .pair{grid-template-columns:minmax(0,1fr)}.pair p{font-size:19px}
   .panel{padding:28px 24px}.hero-in{gap:32px}.board{flex-basis:280px}
 }
+.home{padding:16px 24px;border-bottom:1px solid var(--line);display:flex;justify-content:center}
+.home p{max-width:1040px;width:100%;margin:0}
+.home a{display:inline-block;padding:8px 0;font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.4;color:var(--pink-dark);text-underline-offset:4px}
+.home a:hover{color:var(--pink-darker)}
+.home a:focus-visible{outline:3px solid var(--teal-dark);outline-offset:3px}
+@media (max-width:640px){.home{padding:10px 20px}.home a{font-size:18px}}
 </style>
 </head>
 <body>
+
+<nav class="home" aria-label="Naar de hoofdpagina">
+  <p><a href="/">Hoe vertel ik het de kinderen?</a></p>
+</nav>
 
 <header class="hero">
   <div class="hero-in">
